@@ -2,6 +2,10 @@
 
 Outil pédagogique, sans usage clinique. Utiliser uniquement des données anonymisées.
 
+## Présentation de soutenance
+
+[Consulter la présentation Néphro (PDF, 10 diapositives)](Nephro_Presentation.pdf).
+
 ## Vidéo de démonstration
 
 [Voir ou télécharger la démonstration de Néphro (MP4, 1 min 37 s)](Nephro_Demonstration.mp4) : parcours des six pages, entraînement, évaluation et prédictions.
