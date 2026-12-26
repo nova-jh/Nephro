@@ -2,6 +2,10 @@
 
 Outil pédagogique, sans usage clinique. Utiliser uniquement des données anonymisées.
 
+## Vidéo de démonstration
+
+[Voir ou télécharger la démonstration de Néphro (MP4, 1 min 37 s)](Nephro_Demonstration.mp4) : parcours des six pages, entraînement, évaluation et prédictions.
+
 ## Lancement
 
 Sous Windows (Python 3.11 ou 3.12), double-cliquer sur Lancer.cmd. Une première installation peut nécessiter Internet. Pour un environnement neuf, ouvrir un terminal dans ce dossier et exécuter :
